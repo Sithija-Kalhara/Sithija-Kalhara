@@ -213,18 +213,18 @@ Python       ███████████████░░░░░░  75
 
 <!-- YOUTUBE_VIDEO_START -->
 <div align="center">
-  <a href="https://www.youtube.com/watch?v=9tNqpf1n2wk" target="_blank">
-    <img src="https://img.youtube.com/vi/9tNqpf1n2wk/hqdefault.jpg" alt="More than a crush—Lara Croft raised a whole generation of gamers! 🗿🎮 #LaraCroft #Gaming" width="480" style="border-radius:12px;" />
+  <a href="https://www.youtube.com/watch?v=MtTcPhNeGHk" target="_blank">
+    <img src="https://img.youtube.com/vi/MtTcPhNeGHk/hqdefault.jpg" alt="New Video on Eyerone #Shorts" width="480" style="border-radius:12px;" />
   </a>
   <br/>
   <br/>
   <br/>
-  <a href="https://www.youtube.com/watch?v=9tNqpf1n2wk" target="_blank">
-    <img src="https://img.shields.io/badge/▶ Watch Now-More%20than%20a%20crushLara%20Croft%20ra-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  <a href="https://www.youtube.com/watch?v=MtTcPhNeGHk" target="_blank">
+    <img src="https://img.shields.io/badge/▶ Watch Now-New%20Video%20on%20Eyerone%20Shorts-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
   </a>
   <br/>
   <br/>
-  <sub>📅 Published: 2026-07-30</sub>
+  <sub>📅 Published: 2026-12-07</sub>
 </div>
 <!-- YOUTUBE_VIDEO_END -->
 
