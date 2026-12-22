@@ -213,18 +213,18 @@ Python       ███████████████░░░░░░  75
 
 <!-- YOUTUBE_VIDEO_START -->
 <div align="center">
-  <a href="https://www.youtube.com/watch?v=VS68MuwT4oU" target="_blank">
-    <img src="https://img.youtube.com/vi/VS68MuwT4oU/hqdefault.jpg" alt="Check eyerone uplaod #Shorts" width="480" style="border-radius:12px;" />
+  <a href="https://www.youtube.com/watch?v=3dQNtrBkoYI" target="_blank">
+    <img src="https://img.youtube.com/vi/3dQNtrBkoYI/hqdefault.jpg" alt="0 views → 1. It only takes one 👁️ | Eyerone, Coming 2027 #Shorts" width="480" style="border-radius:12px;" />
   </a>
   <br/>
   <br/>
   <br/>
-  <a href="https://www.youtube.com/watch?v=VS68MuwT4oU" target="_blank">
-    <img src="https://img.shields.io/badge/▶ Watch Now-Check%20eyerone%20uplaod%20Shorts-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  <a href="https://www.youtube.com/watch?v=3dQNtrBkoYI" target="_blank">
+    <img src="https://img.shields.io/badge/▶ Watch Now-0%20views%20%201%20It%20only%20takes%20one%20%20-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
   </a>
   <br/>
   <br/>
-  <sub>📅 Published: 2026-12-09</sub>
+  <sub>📅 Published: 2026-12-22</sub>
 </div>
 <!-- YOUTUBE_VIDEO_END -->
 
