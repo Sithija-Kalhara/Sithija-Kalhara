@@ -213,18 +213,18 @@ Python       ███████████████░░░░░░  75
 
 <!-- YOUTUBE_VIDEO_START -->
 <div align="center">
-  <a href="https://www.youtube.com/watch?v=HwK_Bc9_9OE" target="_blank">
-    <img src="https://img.youtube.com/vi/HwK_Bc9_9OE/hqdefault.jpg" alt="Hogwarts Legacy PS5 | Mr Flexy" width="480" style="border-radius:12px;" />
+  <a href="https://www.youtube.com/watch?v=vwt5Aa6FLyQ" target="_blank">
+    <img src="https://img.youtube.com/vi/vwt5Aa6FLyQ/hqdefault.jpg" alt="House Cup එක උස්සමු | Hogwarts Legacy PS5 | Mr Flexy" width="480" style="border-radius:12px;" />
   </a>
   <br/>
   <br/>
   <br/>
-  <a href="https://www.youtube.com/watch?v=HwK_Bc9_9OE" target="_blank">
-    <img src="https://img.shields.io/badge/▶ Watch Now-Hogwarts%20Legacy%20PS5%20%20Mr%20Flexy-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  <a href="https://www.youtube.com/watch?v=vwt5Aa6FLyQ" target="_blank">
+    <img src="https://img.shields.io/badge/▶ Watch Now-House%20Cup%20%20%20%20Hogwarts%20Legacy%20P-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
   </a>
   <br/>
   <br/>
-  <sub>📅 Published: 2026-12-31</sub>
+  <sub>📅 Published: 2027-01-01</sub>
 </div>
 <!-- YOUTUBE_VIDEO_END -->
 
