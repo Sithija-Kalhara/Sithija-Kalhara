@@ -224,7 +224,7 @@ Python       ███████████████░░░░░░  75
   </a>
   <br/>
   <br/>
-  <sub>📅 Published: 2027-01-01</sub>
+  <sub>📅 Published: 2027-01-02</sub>
 </div>
 <!-- YOUTUBE_VIDEO_END -->
 
